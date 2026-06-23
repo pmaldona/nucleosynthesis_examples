@@ -1,0 +1,29 @@
+# Astrophysical S-factors for H-burning stars.
+# Up-to-date data from Solar Fusion III article (arXiv:2405.06470).
+# Units:	[S(0)] = MeV·b;	[S´(0)] = b;	[S´´(0)] = b/MeV
+# Uncertainties (fr_err) are given as a fraction of their mean value.
+# Values for which there are no recommendations are marked as NA
+
+
+# Reaction      Sij      S(0)        S´(0)       S´´(0)       fr_err_S0     fr_err_S´0      fr_err_S´´0
+1H(p,e+nu)2H    S11      4.09e-25    4.499e-24   9.898e-23    1.5e-2        1.82e-2         2.98e-1
+2H(p,g)3He      S12      2.028e-7    NA          NA           2.55e-2       NA              NA
+3He(3He,2p)4He  S33      5.21        -4.90       22.42        2.26e-2       3.09e-1         1.25
+3He(a,g)7Be     S34      5.61e-4     -3.029e-4   NA           5.07e-2       1.3e-1          NA
+3He(p,e+nu)4He  Shep     8.6e-23     NA          NA           3.02e-1       NA              NA
+7Be(p,g)8B      S17      2.05e-5     NA          NA           3.41e-2       NA              NA
+
+14N(p,g)15O     S114     1.68e-3     NA          NA           8.4e-2        NA              NA
+12C(p,g)13N     S112     1.44e-3     2.71e-3     3.74e-2      4.17e-2       NA              NA
+13C(p,g)14N     S113     6.1e-3      1.04e-2     9.20e-2      6.56e-2       NA              NA
+15N(p,g)16O     S115_g   4.0e-2      1.07e-1     1.84         7.5e-2        NA              NA
+15N(p,a)12C     S115_a   73          3.37e2      1.32e4       6.85e-2       NA              NA
+16O(p,g)17F     S116     1.092e-2    -4.9e-2     3.11e-1      4.03e-2       NA              NA
+17O(p,g)18F     S117     4.7e-3      NA          NA           2.13e-1       NA              NA
+18O(p,g)19F     S118     2.30e-2     NA          NA           1.65e-1       NA              NA
+
+20Ne(p,g)21Na   S120     6.776       NA          NA           8.12e-2       NA              NA
+21Ne(p,g)22Na   S121     2.0e-2      NA          NA           3.0           NA              NA
+22Ne(p,g)23Na   S122     0.415       NA          NA           2.19e-1       NA              NA
+23Na(p,g)24Mg   S123     1.80e-2     0           0            0.5           NA              NA
+
